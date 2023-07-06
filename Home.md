@@ -77,7 +77,7 @@ If you encounter any issues while using the CardiacRecorder app, please try the 
 1. Ensure that you have the latest version of the app installed.
 2. Check your device's internet connectivity if any features require accessing online resources.
 3. Restart theapp and try the action again.
-4. If the problem persists, contact our support team at support@example.com for further assistance.
+4. If the problem persists, contact our support team at nasib1026@gmail.com for further assistance.
 
 ## FAQ
 
@@ -87,7 +87,7 @@ A: Yes, the comment field is optional. You can leave it blank if you don't have 
 
 **Q: How can I delete a measurement?**
 
-A: To delete a measurement, go to the Measurement List screen, find the measurement you want to delete, and swipe left or long-press on the measurement. A delete option will appear, allowing you to remove the measurement from the list.
+A: To delete a measurement, go to the Measurement List screen, find the measurement you want to delete, press delete button on the measurement
 
 **Q: What happens if a blood pressure measurement falls outside the normal range?**
 
