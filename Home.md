@@ -31,7 +31,7 @@ If you're a new user, you need to register an account to access the app's featur
 5. After registration, you can log in using your credentials.
 
 ## UML Diagram
-<img src=""/>
+<img src="https://github.com/abdulla30r/CardiacRecorder/blob/master/UML.jpeg"/>
 
 ## User Interface
 
