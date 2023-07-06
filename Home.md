@@ -30,6 +30,9 @@ If you're a new user, you need to register an account to access the app's featur
 4. Tap on **Register** to create your account.
 5. After registration, you can log in using your credentials.
 
+## UML Diagram
+<img src=""/>
+
 ## User Interface
 
 The CardiacRecorder app provides a user-friendly interface with the following main screens and components:
